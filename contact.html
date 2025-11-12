@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contactpage</title>
+    <style>
+    html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%; /* Set both html and body to 100% height */
+        font-family: Arial;
+        background: linear-gradient(to right, orange, rgb(232, 25, 145));
+        background-size: cover;
+        background-repeat: no-repeat;
+        overflow-x: hidden;
+        overflow-y: hidden;
+    }
+
+    nav {
+        height: 70px;  
+        margin-top: 50px;
+        margin-left: 200px;
+        margin-right:200px ;
+    }
+
+    ul {
+        
+        display: flex;
+        justify-content: space-between; /* Distribute space between items */
+        align-items: center;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        margin-right: 30px; /* Add spacing between menu items */
+    }
+
+    li a {
+        color: beige;
+        text-decoration: none;
+        font-size: 15px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    li a:hover{
+    
+        color: black;
+    }
+   .mob {
+        margin-right: auto; 
+        font-size: 20px; 
+        color: beige;
+         
+    }
+    .cta-button {
+        margin-top: 5px;
+        color: white; 
+        padding: 10px 15px; 
+        text-align: center; 
+        text-decoration: none; 
+        border-radius: 10px; 
+        font-size: 15px;
+        border: 1px solid white; 
+        display: inline-block; 
+    }
+   .cta-button:hover {
+         
+        border: 2px solid white;
+        color: black;
+    }
+    .contact-info {
+            margin: 50px auto; 
+            padding: 20px; 
+            background-color:pink; 
+            border-radius: 10px; 
+            max-width: 600px; 
+            text-align: center;
+            
+        }
+
+        .social-media {
+            margin-top: 15px;
+        }
+
+        .social-media a {
+            margin: 0 10px;
+            color: black; 
+            text-decoration: none;
+        }
+
+        .social-media a:hover {
+            text-decoration: underline;
+        }
+</style>
+
+
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="mob">MOB<i>-APP</i></li>
+            <li><a href="index2.html">Home</a></li>
+            <li><a href="feature.html">Feature</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a class="cta-button" href="download.html">Download</a></li>
+            
+        </ul>
+    </nav>
+    <div class="contact-info">
+        <h3>Contact Us</h3>
+        <p>Email: info@empoweringpossibilities.org</p>
+        <p>Phone: +91989887788</p>
+        <p>Address: 123 Charity Lane, City, State, ZIP</p>
+
+        <div class="social-media">
+            <h4>Follow Us:</h4>
+            <a href="https://www.facebook.com/">Facebook</a>
+            <a href="https://twitter.com/">Twitter</a>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://in.linkedin.com/">LinkedIn</a>
+        </div>
+    </div>
+
+    
+</body>
+</html>
